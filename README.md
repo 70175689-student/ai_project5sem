@@ -2,8 +2,6 @@
 
 Classroom lecture recording, transcript-only study notes, and multilingual study tools grounded in your teacher's words.
 
-## Screenshots
-Screenshots are stored in `docs/screenshots/`.
 
 ## Features
 - Classroom creation with join codes, Copy/Share actions, and role-based access (`teacher`, `student`, `admin`)
