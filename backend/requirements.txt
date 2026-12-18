@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+PyJWT
+bcrypt
+python-multipart
+fpdf2
+arabic-reshaper
+python-bidi
+pypdf
+python-docx
+boto3
+httpx
+pytest

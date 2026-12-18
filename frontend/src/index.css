@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@media print {
+  header,
+  button,
+  audio,
+  select {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+}
