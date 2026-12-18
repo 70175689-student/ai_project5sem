@@ -47,7 +47,10 @@ app.add_middleware(
 
 @app.on_event("startup")
 def _on_startup() -> None:
-    recover_stuck_jobs()
+    try:
+        recover_stuck_jobs()
+    except Exception:
+        pass
 
 
 _RATE_BUCKETS: dict[str, list[float]] = defaultdict(list)
