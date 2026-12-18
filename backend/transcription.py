@@ -2,8 +2,6 @@ import logging
 import os
 from pathlib import Path
 
-import av
-import numpy as np
 from sqlalchemy.orm import sessionmaker
 
 from database import SessionLocal
@@ -29,8 +27,11 @@ def _get_model():
     return _model
 
 
-def _decode_audio_16k_mono(audio_path: str) -> np.ndarray:
+def _decode_audio_16k_mono(audio_path: str):
     """Decode audio via PyAV without metadata_errors kwarg, resampled to 16kHz mono float32."""
+    import av
+    import numpy as np
+
     resampler = av.AudioResampler(format="s16", layout="mono", rate=16000)
     chunks: list[np.ndarray] = []
     with av.open(audio_path, mode="r") as container:
